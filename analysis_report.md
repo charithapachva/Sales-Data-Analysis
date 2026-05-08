@@ -13,7 +13,7 @@ Analyze sales data using pandas.
 - Found highest sales
 - Identified best-selling product
 
-### esults
+### Results
 - Total Revenue: 161000
 - Average Sales: 32200
 - Highest Sale: 100000
